@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Somnath Bobe - Portfolio</title>
+  <meta name="description" content="Somnath Bobe — Computer Engineering student (2022–2026), projects in Kafka, Docker, RAG/LLM, Power BI; hackathon achievements; internship at USA-based AI-ML startup.">
+  <style>
+    :root{
+      --brand:#1e3a8a;
+      --bg:#f5f7fb;
+      --text:#1f2937;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#10b981;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      margin:0; padding:0;
+      color:var(--text);
+      background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 30%);
+    }
+    header{
+      background: radial-gradient(1200px 600px at 50% -20%, #1e3a8a 0%, #0b1c4f 70%);
+      color:#fff; text-align:center; padding:64px 16px 48px;
+    }
+    header h1{margin:0; font-size:2.4rem; letter-spacing:0.3px}
+    header p{margin:10px auto 0; max-width:720px; font-size:1.05rem; color:#e5e7eb}
+    .container{max-width:980px; margin: -28px auto 48px; padding:0 16px}
+    section{
+      background:var(--card); border-radius:14px;
+      box-shadow:0 12px 28px rgba(2,6,23,0.08);
+      padding:22px 20px; margin:18px 0;
+    }
+    h2{
+      color:var(--brand); font-size:1.2rem; margin:0 0 12px;
+      border-bottom:2px solid #e5e7eb; padding-bottom:8px;
+    }
+    .pill{display:inline-block; padding:6px 10px; border-radius:999px; background:#eef2ff; color:#1e3a8a; font-weight:600; font-size:0.85rem; margin:4px 6px 0 0}
+    ul{list-style:none; padding:0; margin:0}
+    li{margin:8px 0; line-height:1.5}
+    .row{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    .meta{color:var(--muted); font-size:0.95rem}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px}
+    .project{border:1px solid #e5e7eb; border-radius:12px; padding:14px}
+    .project h3{margin:0 0 6px; font-size:1.05rem}
+    .project .stack{font-size:0.9rem; color:var(--muted)}
+    a{color:var(--brand); text-decoration:none; font-weight:600}
+    a:hover{text-decoration:underline}
+    footer{ text-align:center; color:#e5e7eb; background:#0b1c4f; padding:18px; margin-top:26px}
+    .cta{
+      margin-top:10px; display:inline-block; background:var(--accent); color:#052e1a;
+      padding:8px 12px; border-radius:10px; font-weight:700; text-decoration:none
+    }
+    @media (max-width:720px){ .row{grid-template-columns:1fr} header h1{font-size:2rem} }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Somnath Bobe</h1>
+    <p>Computer Engineering Student (2022–2026) • Systems, Data, and AI • Kafka, Docker, Power BI, RAG/LLMs</p>
+  </header>
+
+  <div class="container">
+
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>
+        Final-year Computer Engineering student focused on reliable systems and applied AI, with experience across modular architectures, event streaming, and data storytelling. Built Kafka-driven services, containerized deployments, and RAG pipelines, and contributed in Agile environments to ship useful, user-centric solutions.
+      </p>
+      <div>
+        <span class="pill">Kafka</span>
+        <span class="pill">Docker & Compose</span>
+        <span class="pill">Python</span>
+        <span class="pill">Power BI</span>
+        <span class="pill">RAG + LLMs</span>
+        <span class="pill">SQL</span>
+        <span class="pill">Linux</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <div class="grid">
+
+        <article class="project">
+          <h3>AIBC — Wallet (Modular Budget Tracker)</h3>
+          <p>
+            Designed a modular personal finance tool with four services: QR Scanning, Categorization, Transaction Handling, and UI Monitoring; each containerized and orchestrated with Docker Compose. Integrated Apache Kafka for real-time inter-service communication and added health checks and logging with a planned CI/CD iteration. Embedded Power BI for daily/monthly payment insights; cloud deployment in progress.
+          </p>
+          <p class="stack">Python • Kafka • Docker Compose • QR Scanner • Ollama (Mistral) • Power BI</p>
+          <!-- Optional links -->
+          <!-- <a href="#" class="cta">View repo</a> -->
+        </article>
+
+        <article class="project">
+          <h3>The Food Calendar</h3>
+          <p>
+            Built a system to reduce wastage of food and medicinal stocks for individuals, with a focus on usable features and scalable data management suitable for larger institutions. Prioritized reliability and user convenience in the data model and workflows.
+          </p>
+          <p class="stack">Python • SQL • Data modeling</p>
+        </article>
+
+        <article class="project">
+          <h3>Library Management System</h3>
+          <p>
+            Implemented a basic LMS to practice secure data handling, SQL-based access patterns, and reliability-oriented design decisions for CRUD operations and role-aware access.
+          </p>
+          <p class="stack">C • SQL • OOP basics</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <div class="project">
+        <h3>AI‑ML Intern — Art Viewings (USA-based startup)</h3>
+        <p class="meta">2024 • Agile development, RAG/LLM</p>
+        <ul>
+          <li>Worked in Agile teams on iterative development, testing, and issue resolution for domain-specific AI features.</li>
+          <li>Built RAG pipelines and trained open-source LLMs on agricultural datasets; explored collaborations for data sharing with government agencies.</li>
+        </ul>
+      </div>
+
+      <div class="grid">
+        <div class="project">
+          <h3>Smart India Hackathon — College Representative</h3>
+          <ul>
+            <li>Proposed a voice-enabled healthcare kiosk and an AI-powered endemic detector for cluster identification and rapid response.</li>
+            <li>Improved usability via Aadhaar-based recognition tailored for semi‑literate users using OOP concepts.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <h3>NHAI Hackathon — Participant</h3>
+          <ul>
+            <li>Designed strategies to increase Foot Over Bridge utilization using behavior insights and civic tech.</li>
+            <li>Analyzed pedestrian patterns and proposed deterrent infrastructure placements.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <h3>Volunteer — TCS On‑Campus Placement Drive</h3>
+          <ul>
+            <li>Assisted Training & Placement in coordinating 60+ interviewers and easing the process for 500+ candidates.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <div class="row">
+        <div>
+          <ul>
+            <li><strong>Programming:</strong> Python, C, SQL, Bash</li>
+            <li><strong>Platforms:</strong> Linux, Windows</li>
+            <li><strong>Data & BI:</strong> Power BI, Data Modeling</li>
+            <li><strong>Dev & Infra:</strong> Docker, Docker Compose, Kafka, Git</li>
+            <li><strong>AI/ML:</strong> RAG, LLM training (Ollama/Mistral)</li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li><strong>Foundations:</strong> OOP basics, Cloud computing basics, Information Security basics</li>
+            <li><strong>Soft skills:</strong> Public speaking, Presentation, Strong customer focus</li>
+            <li><strong>Certificates/Badges:</strong> DSA in C, NDG Linux Unhatched (Cisco), OpenLearn InfoSec, Cloud Computing Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul>
+        <li><strong>B.Tech, Computer Engineering</strong> — JSPM Rajarshi Shahu College of Engineering, 2022–2026, CGPA 8.1</li>
+        <li><strong>Class 12 (MSBSHSE)</strong> — City Pride Jr. College, 2022, 63%</li>
+        <li><strong>Class 10 (CBSE)</strong> — Podar International School, 2020, 93.4%</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>Email: <a href="mailto:Bobe.somnath@gmail.com">Bobe.somnath@gmail.com</a></p>
+      <p>Phone: <a href="tel:+917738488828">+91‑7738488828</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourusername" rel="noopener">linkedin.com/in/yourusername</a></p>
+      <p>GitHub: <a href="https://github.com/yourusername" rel="noopener">github.com/yourusername</a></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Somnath Bobe</p>
+  </footer>
+
+</body>
+</html>
